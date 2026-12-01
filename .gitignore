@@ -1,0 +1,16 @@
+# Credenciales y entorno local
+.env
+.env.*
+!.env.example
+
+# Entorno virtual de Python
+.venv/
+venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Historiales de conversaciones locales
+historial_chats/
